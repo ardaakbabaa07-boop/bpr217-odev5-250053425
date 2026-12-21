@@ -1,0 +1,21 @@
+BPR217 Ödev 5 | Arda Akbaba | 250053425
+kitaplar.csv: 4 yüklendi, 0 atlandı.
+oturumlar.csv: 1 yüklendi, 0 atlandı.
+
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: Toplam kitap: 4
+OKUNACAK: 1
+OKUNUYOR: 2
+BITTI: 1
+Roman: 0 sayfa
+Bilim: 0 sayfa
+Tarih: 40 sayfa
+Kişisel Gelişim: 0 sayfa
+Diğer: 0 sayfa
+En çok okunan: Nutuk (40 sayfa)
+Ortalama puan: 5.0
+
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: Veriler kaydedildi.

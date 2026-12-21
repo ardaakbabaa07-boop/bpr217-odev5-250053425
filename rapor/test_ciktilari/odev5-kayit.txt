@@ -1,0 +1,14 @@
+BPR217 Ödev 5 | Arda Akbaba | 250053425
+kitaplar.csv: 4 yüklendi, 0 atlandı.
+oturumlar.csv: 0 yüklendi, 0 atlandı.
+
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: Kitap kodu: Tarih (yyyy-aa-gg, boşsa bugün): Okunan sayfa: 
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: Veriler kaydedildi.
+
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: Veriler kaydedildi.

@@ -1,0 +1,94 @@
+BPR217 Ödev 5 | Arda Akbaba | 250053425
+kitaplar.csv 5. satır atlandı: Eksik veya fazla alan.
+kitaplar.csv 6. satır atlandı: Sayfa sayısı sayı değil.
+kitaplar.csv: 4 yüklendi, 2 atlandı.
+oturumlar.csv: 0 yüklendi, 0 atlandı.
+
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: 1 Başlık / 2 Tür+başlık / 3 Sayfa azalan: KT-006 | Atomik Alışkanlıklar | James Clear | Kişisel Gelişim | 320 | OKUNACAK | 0
+KT-002 | Kozmos | Carl Sagan | Bilim | 396 | OKUNUYOR | 0
+KT-001 | Kürk Mantolu Madonna | Sabahattin Ali | Roman | 160 | BITTI | 5
+KT-003 | Nutuk | Mustafa Kemal Atatürk | Tarih | 600 | OKUNACAK | 0
+
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: 1 Başlık / 2 Tür+başlık / 3 Sayfa azalan: KT-001 | Kürk Mantolu Madonna | Sabahattin Ali | Roman | 160 | BITTI | 5
+KT-002 | Kozmos | Carl Sagan | Bilim | 396 | OKUNUYOR | 0
+KT-003 | Nutuk | Mustafa Kemal Atatürk | Tarih | 600 | OKUNACAK | 0
+KT-006 | Atomik Alışkanlıklar | James Clear | Kişisel Gelişim | 320 | OKUNACAK | 0
+
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: 1 Başlık / 2 Tür+başlık / 3 Sayfa azalan: KT-003 | Nutuk | Mustafa Kemal Atatürk | Tarih | 600 | OKUNACAK | 0
+KT-002 | Kozmos | Carl Sagan | Bilim | 396 | OKUNUYOR | 0
+KT-006 | Atomik Alışkanlıklar | James Clear | Kişisel Gelişim | 320 | OKUNACAK | 0
+KT-001 | Kürk Mantolu Madonna | Sabahattin Ali | Roman | 160 | BITTI | 5
+
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: 1 Bitenler / 2 >300 sayfa / 3 Tür / 4 Yazar: KT-001 | Kürk Mantolu Madonna | Sabahattin Ali | Roman | 160 | BITTI | 5
+
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: 1 Bitenler / 2 >300 sayfa / 3 Tür / 4 Yazar: KT-002 | Kozmos | Carl Sagan | Bilim | 396 | OKUNUYOR | 0
+KT-003 | Nutuk | Mustafa Kemal Atatürk | Tarih | 600 | OKUNACAK | 0
+KT-006 | Atomik Alışkanlıklar | James Clear | Kişisel Gelişim | 320 | OKUNACAK | 0
+
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: 1 Bitenler / 2 >300 sayfa / 3 Tür / 4 Yazar: [Roman, Bilim, Tarih, Kişisel Gelişim, Diğer]
+Tür kodları: ROMAN BILIM TARIH KISISEL_GELISIM DIGER
+Tür: KT-001 | Kürk Mantolu Madonna | Sabahattin Ali | Roman | 160 | BITTI | 5
+
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: 1 Bitenler / 2 >300 sayfa / 3 Tür / 4 Yazar: Yazar: KT-002 | Kozmos | Carl Sagan | Bilim | 396 | OKUNUYOR | 0
+
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: Kod: Başlık: Yazar: [Roman, Bilim, Tarih, Kişisel Gelişim, Diğer]
+Tür kodları: ROMAN BILIM TARIH KISISEL_GELISIM DIGER
+Tür: Sayfa: Kitap eklendi.
+
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: Kitap kodu: Tarih (yyyy-aa-gg, boşsa bugün): Okunan sayfa: 
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: Kitap kodu: Puan: Hata: Yalnızca bitmiş kitaba puan verilir.
+
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: Kitap kodu: Tarih (yyyy-aa-gg, boşsa bugün): Okunan sayfa: 
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: Kitap kodu: Puan: 
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: Kitap kodu: Tarih (yyyy-aa-gg, boşsa bugün): Okunan sayfa: Hata: Kitap bulunamadı: KT-999
+
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: Toplam kitap: 5
+OKUNACAK: 2
+OKUNUYOR: 1
+BITTI: 2
+Roman: 0 sayfa
+Bilim: 0 sayfa
+Tarih: 0 sayfa
+Kişisel Gelişim: 0 sayfa
+Diğer: 100 sayfa
+En çok okunan: Deneme Kitabı (100 sayfa)
+Ortalama puan: 5.0
+
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: Kitap kodu: 
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: Veriler kaydedildi.
+
+1) Kitap ekle  2) Listele  3) Filtrele  4) Oturum ekle
+5) Puan ver  6) İstatistikler  7) Sil  8) Kaydet  0) Kaydet ve çık
+Seçim: Veriler kaydedildi.
